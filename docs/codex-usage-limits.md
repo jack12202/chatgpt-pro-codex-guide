@@ -1,4 +1,4 @@
-# Codex 额度不够：先排除四类问题
+# Codex 额度不够怎么办：先排除四类问题
 
 一句话答案：**看到限制提示时，先判断是正常用量消耗、任务过重、订阅状态异常，还是把 API 账单与 ChatGPT 额度混在了一起。**
 
@@ -54,7 +54,6 @@ OpenAI 明确区分两种方式：ChatGPT 登录使用订阅侧权益，API Key 
 
 如果你的订阅状态正常，但使用强度确实超过 Plus，继续看[Pro 5x / 20x 选择](gpt-pro-5x-20x.md)；如果已出现扣款或续费异常，先走[支付失败分流](payment-failed.md)。
 
-需要按账号状态判断，可以查看 [嘉哥GPT的 Codex / Pro 排查入口](https://www.gpt4.pro/codex/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide&utm_content=codex_usage_limits)。
+需要按账号状态判断，可以查看 [嘉哥 GPT 的 Codex / Pro 排查入口](https://www.gpt4.pro/codex/?utm_source=github&utm_medium=repository&utm_campaign=gpt_recharge_guide_202608&utm_content=codex_usage_limits_end)。
 
-官方来源：[Codex Pricing — usage limits](https://learn.chatgpt.com/docs/pricing#what-are-the-usage-limits-for-my-plan) · [Codex Authentication](https://learn.chatgpt.com/docs/auth)。最后核验：2026-07-15。
-
+官方来源：[Using Codex with your ChatGPT plan](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) · [Using Credits for Flexible Usage](https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-free-go-plus-pro-sora)。最后核验：2026-08-04。

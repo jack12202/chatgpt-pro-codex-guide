@@ -1,6 +1,6 @@
-# ChatGPT Pro / Codex 支付失败分流
+# ChatGPT Plus / Pro 支付失败怎么办：先看有没有扣款
 
-一句话答案：**先看有没有扣款，再看订阅是否生效，最后才判断是否是 Codex 用量限制；不要把四种问题都当成“换卡重试”。**
+遇到“ChatGPT Plus 支付失败”“GPT 充值失败”或 `Your card has been declined` 时，先看有没有扣款，再看订阅是否生效，最后才判断是否是 Codex 用量限制；不要把四种问题都当成“换卡重试”。
 
 ## 先分成四类
 
@@ -47,9 +47,8 @@
 
 ## 下一步
 
-如果你已完成分类但仍无法恢复，可以进入 [嘉哥GPT的 Pro / Codex 支付排查页](https://www.gpt4.pro/pay/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide&utm_content=payment_failed)。
+如果你已完成分类但仍无法恢复，可以进入 [嘉哥 GPT 的 Plus / Pro 支付排查页](https://www.gpt4.pro/pay/?utm_source=github&utm_medium=repository&utm_campaign=gpt_recharge_guide_202608&utm_content=payment_failed_end)。
 
 额度问题请看[Codex 额度排查](codex-usage-limits.md)，渠道风险请看[账号与渠道安全清单](account-safety.md)。
 
 > 本文不替代银行、OpenAI 或支付通道的最终处理结果，也不承诺退款一定成功。
-

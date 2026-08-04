@@ -1,4 +1,4 @@
-# Codex 选 Plus 还是 Pro：按中断成本判断
+# Codex 到底开 Plus 还是 Pro：按中断成本判断
 
 一句话答案：**偶尔做聚焦编码任务先用 Plus；每天把 Codex 放进真实项目，并且限制已经影响交付，再比较 Pro。**
 
@@ -53,7 +53,7 @@ ChatGPT 订阅和 API Key 账单分开。需要由程序、CI 或后端调用时
 
 ## 下一步
 
-还没确定用量，先看[Codex 额度排查](codex-usage-limits.md)。已经确认需要升级，可以查看 [嘉哥GPT的 Codex 使用强度与开通说明](https://www.gpt4.pro/codex/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=codex_plus_or_pro_end)。
+还没确定用量，先看[Codex 额度排查](codex-usage-limits.md)。已经确认需要升级，可以查看 [嘉哥 GPT 的 Codex 使用强度与开通说明](https://www.gpt4.pro/codex/?utm_source=github&utm_medium=repository&utm_campaign=gpt_recharge_guide_202608&utm_content=codex_plus_or_pro_end)。
 
 官方来源：[Using Codex with your ChatGPT plan](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) · [Using Credits for Flexible Usage](https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-free-go-plus-pro-sora)。最后核验：2026-08-04。
 

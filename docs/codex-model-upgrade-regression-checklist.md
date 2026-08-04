@@ -99,6 +99,6 @@
 
 这套测试用于判断模型是否适合你的项目，不用于证明必须购买更高套餐。只有真实工作流稳定、任务边界清楚，且使用限制持续影响交付时，才进入[Plus / Pro 选择](codex-plus-or-pro.md)或[额度排查](codex-usage-limits.md)。
 
-需要进一步判断使用强度，可以查看 [嘉哥GPT的 Codex / Pro 专题](https://www.gpt4.pro/codex/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=model_upgrade_regression_end)。
+需要进一步判断使用强度，可以查看 [嘉哥 GPT 的 Codex / Pro 专题](https://www.gpt4.pro/codex/?utm_source=github&utm_medium=repository&utm_campaign=gpt_recharge_guide_202608&utm_content=model_upgrade_regression_end)。
 
 > 模型名称、可用性、默认设置和用量规则会变化。运行清单前请查看 [OpenAI Codex documentation](https://developers.openai.com/codex) 和账号当前界面。最后核验：2026-08-04。

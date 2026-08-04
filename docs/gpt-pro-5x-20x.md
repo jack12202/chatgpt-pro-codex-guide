@@ -1,4 +1,4 @@
-# ChatGPT Pro 5x / 20x 怎么选
+# GPT Pro 5X / 20X 怎么选：ChatGPT Pro 充值前判断
 
 一句话答案：**先把 5x 当作高频个人开发者档，把 20x 当作长任务、多项目和高昂中断成本档；不要因为“更高级”直接选 20x。**
 
@@ -51,6 +51,6 @@ OpenAI 当前说明，Codex 的计划内用量会随模型、任务复杂度、�
 
 ## 下一步
 
-仍不确定是否需要 Pro，返回[Plus / Pro 判断](codex-plus-or-pro.md)。已确认使用强度，可以查看 [嘉哥GPT的 Pro 方案说明](https://www.gpt4.pro/pro/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=gpt_pro_5x_20x_end)。
+仍不确定是否需要 Pro，返回[Plus / Pro 判断](codex-plus-or-pro.md)。已确认使用强度，可以查看 [嘉哥 GPT 的 Pro 方案说明](https://www.gpt4.pro/pro/?utm_source=github&utm_medium=repository&utm_campaign=gpt_recharge_guide_202608&utm_content=gpt_pro_5x_20x_end)。
 
 官方来源：[Using Codex with your ChatGPT plan](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) · [Using Credits for Flexible Usage](https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-free-go-plus-pro-sora)。最后核验：2026-08-04。

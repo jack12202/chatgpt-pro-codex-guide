@@ -55,6 +55,6 @@ API 账户可用不等于 ChatGPT 账号拥有 Plus / Pro，也不会自动增�
 
 ## 下一步
 
-如果你确认是交互式 Codex，但还不知道 Plus 是否够用，继续看[Plus / Pro 判断](codex-plus-or-pro.md)。需要按使用强度准备套餐，可以查看 [嘉哥GPT的 Codex 开通说明](https://www.gpt4.pro/codex/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=subscription_vs_api_key_end)。
+如果你确认是交互式 Codex，但还不知道 Plus 是否够用，继续看[Plus / Pro 判断](codex-plus-or-pro.md)。需要按使用强度准备套餐，可以查看 [嘉哥 GPT 的 Codex 开通说明](https://www.gpt4.pro/codex/?utm_source=github&utm_medium=repository&utm_campaign=gpt_recharge_guide_202608&utm_content=subscription_vs_api_key_end)。
 
 官方来源：[OpenAI Codex documentation](https://developers.openai.com/codex) · [Using Codex with your ChatGPT plan](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan)。最后核验：2026-08-04。

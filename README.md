@@ -1,68 +1,54 @@
-# ChatGPT Pro / Codex 中文决策与实战指南
+# 2026 GPT 充值指南：ChatGPT Plus / Pro 国内怎么充值
 
-> 先判断问题来自入口、任务边界、配置、额度、支付还是账号安全，再决定该改工作流，还是比较 Plus / Pro。
+这是一份面向中文用户的 **GPT 充值、ChatGPT 充值、ChatGPT Plus 充值和 ChatGPT Pro 充值**指南。重点回答：国内怎么付费、没有海外卡怎么办、充值到哪个账号、价格怎么看，以及付款失败后该不该继续重试。
 
-这个仓库面向使用 Codex 的中文开发者。内容分成两层：
+> 先说结论：不要把“充值”理解成买一个陌生账号。长期使用更稳妥的路径，是把 Plus 或 Pro 开通到自己的 ChatGPT 账号，保留订单，并在账号内验收订阅状态。
 
-- **决策与排障**：Plus / Pro、用量、Credits、支付失败、账号与渠道安全；
-- **可验证实践**：入口选择、项目规则、审批、Skill、测试、审阅和任务恢复。
+内容由嘉哥AI整理维护。嘉哥 GPT 是第三方 ChatGPT Plus / Pro 充值服务品牌，官网为 GPT4.pro；不是 OpenAI 官方或官方授权渠道。
 
-内容由 **嘉哥AI** 整理维护。**嘉哥GPT（GPT4.pro）** 是嘉哥AI主理的 Plus / Pro 开通与说明站。
+## 按你的搜索词进入
 
-## 30 秒找到入口
-
-| 你现在的问题 | 先看哪篇 | 判断完成后的站点入口 |
+| 你搜索的词 | 先看这篇 | 解决什么问题 |
 | --- | --- | --- |
-| 第一次使用，不知道选 CLI、IDE、App 还是 Cloud | [Codex 四种入口](docs/codex-entry-points.md) | [Codex / Pro 专题](https://www.gpt4.pro/codex/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=readme_entry_points) |
-| 想跑通第一个可以验收的小修改 | [第一次可验收任务](docs/codex-first-verifiable-task.md) | [Codex / Pro 专题](https://www.gpt4.pro/codex/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=readme_first_task) |
-| Codex 没有遵守项目规则或配置没生效 | [项目上下文](docs/codex-project-context.md) · [配置优先级](docs/codex-config-precedence.md) | [Codex / Pro 专题](https://www.gpt4.pro/codex/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=readme_project_context) |
-| 总在请求批准，不确定该不该放行 | [审批与沙箱](docs/codex-approval-and-sandbox.md) | [Codex / Pro 专题](https://www.gpt4.pro/codex/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=readme_approval) |
-| 偶尔写代码，不确定 Plus 是否够用 | [Codex 选 Plus 还是 Pro](docs/codex-plus-or-pro.md) | [Codex / Pro 判断](https://www.gpt4.pro/codex/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=readme_plan_choice) |
-| 看到用量、Credits 或限制提示 | [Codex 用量排查](docs/codex-usage-limits.md) | [Codex / Pro 排查](https://www.gpt4.pro/codex/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=readme_usage) |
-| 长任务中断后总要从头解释 | [让任务可以恢复](docs/codex-task-recovery.md) | [Codex / Pro 判断](https://www.gpt4.pro/codex/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=readme_task_recovery) |
-| Pro 回答突然变浅或表现像 mini | [输出质量分层排查](docs/pro-response-quality-troubleshooting.md) | [Pro 判断](https://www.gpt4.pro/pro/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=readme_quality) |
-| Pro 开通几天后掉订阅 | [订阅连续性检查](docs/pro-subscription-continuity.md) | [稳定性说明](https://www.gpt4.pro/stable/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=readme_continuity) |
-| 付款被拒、扣款未生效或续费失败 | [支付失败分流](docs/payment-failed.md) | [支付排查](https://www.gpt4.pro/pay/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=readme_payment) |
-| 正在比较共享号、低价渠道或第三方服务 | [账号与渠道安全](docs/account-safety.md) | [账号安全说明](https://www.gpt4.pro/safe/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=readme_safety) |
+| GPT 充值、ChatGPT 充值 | [GPT 充值完整指南](docs/chatgpt-gpt-recharge.md) | 先分 Plus、Pro、官方支付和第三方开通 |
+| ChatGPT Plus 充值、GPT Plus 怎么充值 | [ChatGPT Plus 充值教程](docs/chatgpt-plus-recharge.md) | 自己账号、激活卡、付款与验收流程 |
+| ChatGPT Pro 充值、GPT Pro 充值 | [ChatGPT Pro 国内充值指南](docs/chatgpt-pro-recharge.md) | Pro 方案、价格、人工确认和支付方式 |
+| GPT 账号充值、ChatGPT 账号怎么充值 | [GPT 账号充值说明](docs/gpt-account-recharge.md) | 本人账号、共享号和成品号的区别 |
+| GPT 充值多少钱、GPT 价格 | [GPT 充值价格怎么计算](docs/gpt-recharge-price.md) | Plus、Pro、支付和售后成本 |
+| ChatGPT 充值平台、GPT 充值网站 | [充值平台安全清单](docs/account-safety.md) | 密码边界、账号归属、订单和售后 |
+| ChatGPT Plus 支付失败、card declined | [支付失败分流](docs/payment-failed.md) | 未扣款、已扣款、续费失败分别处理 |
+| 没有海外卡怎么充值 GPT | [无海外卡开通路径](docs/no-overseas-card.md) | 官方支付、第三方协助和共享号怎么选 |
+| Codex 开 Plus 还是 Pro | [Codex 套餐选择](docs/codex-plus-or-pro.md) | 按真实使用强度判断是否升级 |
+| Codex 额度不够怎么办 | [Codex 额度排查](docs/codex-usage-limits.md) | 区分额度、Credits、订阅和 API 账单 |
+| GPT Pro 5X / 20X 怎么选 | [Pro 5X / 20X 选择](docs/gpt-pro-5x-20x.md) | 按任务强度和中断成本选方案 |
+| Pro 开通几天后掉订阅 | [Pro 订阅连续性检查](docs/pro-subscription-continuity.md) | 下单前确认责任边界，异常后保存证据 |
 
-## 五条阅读路径
+## GPT 充值先确认四件事
 
-### 1. 第一次使用 Codex
+### 1. 充值到谁的账号
 
-[四种入口](docs/codex-entry-points.md) → [第一次可验收任务](docs/codex-first-verifiable-task.md) → [项目上下文](docs/codex-project-context.md)
+优先开通到自己的账号。共享号、成品号和临时账号会把登录权、历史记录和续费控制交给别人，不适合长期保存工作资料。
 
-### 2. 配置、权限与项目边界
+### 2. 是否需要交出密码
 
-[审批与沙箱](docs/codex-approval-and-sandbox.md) → [配置优先级](docs/codex-config-precedence.md) → [AGENTS.md、Skills、MCP](docs/agents-skills-mcp.md)
+正常的协助开通不应默认索要 ChatGPT 密码、邮箱验证码或支付验证码。任何需要敏感信息的步骤，都应说明用途、操作边界和完成后的失效方式。
 
-### 3. Skill 与重复工作流
+### 3. 完成后怎样验收
 
-[第一个 Skill](docs/codex-first-skill.md) → [Skill 输入契约](docs/skill-input-contract.md)
+不要只看服务方说“已经充值”。应回到自己的 ChatGPT 账号确认套餐状态，并保留订单、付款记录和开通时间。
 
-### 4. 测试、审阅与回归
+### 4. 异常由谁处理
 
-[实战 01：输入校验与测试](docs/verifiable-change-01-python-validation.md) → [实战 02：测试全绿仍不能合并](docs/verifiable-change-02-change-review.md) → [实战 03：把 Bug 变成回归测试](docs/verifiable-change-03-regression-test.md)
+充值失败、已扣款未生效、短期掉订阅、续费失败和账号限制不是同一种问题。付款前先确认售后处理范围，出现异常时不要立刻重复付款。
 
-### 5. 用量、Pro、支付与安全
+## 这个仓库为什么保留 Codex 内容
 
-[Plus / Pro 判断](docs/codex-plus-or-pro.md) → [用量排查](docs/codex-usage-limits.md) → [任务恢复](docs/codex-task-recovery.md) → [Pro 方案判断](docs/gpt-pro-5x-20x.md) → [支付失败](docs/payment-failed.md) → [账号安全](docs/account-safety.md)
+不少用户充值 Plus 或 Pro，是为了获得 Codex 使用权益。因此这里保留套餐选择、额度和 API Key 边界，但这些是充值决策的辅助内容，不再让配置、Skill 或代码测试文章占据仓库主线。
 
 完整目录见 [docs/README.md](docs/README.md)。
 
-## 可直接复用的模板
+## 下一步
 
-- [AGENTS.md 最小模板](templates/AGENTS.example.md)
-- [长任务交接模板](templates/handoff.example.md)
-- [最近三次任务用量审计](templates/usage-audit.example.md)
-- [审批请求记录模板](templates/approval-review.example.md)
-- [最小只读 Skill](templates/minimal-skill/SKILL.md)
+如果你已经确认要开通自己的 ChatGPT 账号，可以进入 [GPT4.pro 的 Plus / Pro 充值说明](https://www.gpt4.pro/?utm_source=github&utm_medium=repository&utm_campaign=gpt_recharge_guide_202608&utm_content=readme_end) 继续比较。
 
-## 当前信息边界
-
-Codex 的计划、用量、Credits、模型和入口会变化。仓库只保留长期有效的判断方法；涉及当前权益时，以 OpenAI 官方页面和账号内显示为准。
-
-嘉哥GPT（GPT4.pro）提供的是第三方信息与开通服务，不是 OpenAI 官方或官方授权渠道。仓库中的站点链接只在读者已经完成对应判断后出现，不把技术教程写成购买页。
-
-官方参考：[Using Codex with your ChatGPT plan](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) · [Codex documentation](https://developers.openai.com/codex)
-
-最后核验：2026-08-04。
+> 本仓库提供第三方中文信息，不替代 OpenAI、银行或支付通道的最终规则。套餐、权益、价格和地区可用性可能变化，官方权益以 OpenAI 当前页面和本人账号显示为准。

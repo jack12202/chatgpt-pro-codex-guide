@@ -1,4 +1,4 @@
-# ChatGPT Pro 开通几天后掉订阅：怎样判断交付连续性
+# ChatGPT Pro 充值后掉订阅怎么办：检查交付连续性
 
 一句话答案：**“今天显示 Pro”只证明当前状态。下单前还要确认账号归属、本人验收、异常核实和售后责任。**
 
@@ -45,6 +45,6 @@
 
 付款现场或订阅状态不明，先看[支付失败分流](payment-failed.md)。准备重新选择长期方案时：
 
-[查看 GPT4.pro 的稳定性与责任边界](https://www.gpt4.pro/stable/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=pro_subscription_continuity_end)
+[查看 GPT4.pro 的稳定性与责任边界](https://www.gpt4.pro/stable/?utm_source=github&utm_medium=repository&utm_campaign=gpt_recharge_guide_202608&utm_content=pro_subscription_continuity_end)
 
 > 嘉哥GPT（GPT4.pro）是第三方信息与服务网站。站点说明用于帮助判断账号归属、开通流程和售后边界，不承诺账号不会被平台限制。

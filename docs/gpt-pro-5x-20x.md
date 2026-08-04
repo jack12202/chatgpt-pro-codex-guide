@@ -2,16 +2,11 @@
 
 一句话答案：**先把 5x 当作高频个人开发者档，把 20x 当作长任务、多项目和高昂中断成本档；不要因为“更高级”直接选 20x。**
 
-## 当前官方口径
+## 先分清官方计划与服务方案名称
 
-OpenAI 当前 Codex 定价页显示：
+OpenAI 当前说明，Codex 的计划内用量会随模型、任务复杂度、上下文和执行位置变化；达到限制后，账号可能显示 Credits、升级或等待重置等不同选项。
 
-- Plus：20 美元/月；
-- Pro：从 100 美元/月起；
-- Pro 可选择相对 Plus 的 5x 或 20x 更高 Codex 用量档；
-- 具体消耗受模型、任务复杂度、上下文和工具调用影响。
-
-最终价格、入口和权益以账号内页面为准。本文不把某一时期的模型次数写成永久承诺。
+本文沿用的“5x / 20x”是嘉哥GPT当前 Pro 服务方案的区分方式，不应理解为 OpenAI 永久固定的消息倍数、功能承诺或所有账号统一显示的套餐名称。最终价格、入口、权益和用量以 OpenAI 当前页面、本人账号显示及下单前确认结果为准。
 
 ## 选择表
 
@@ -56,7 +51,6 @@ OpenAI 当前 Codex 定价页显示：
 
 ## 下一步
 
-仍不确定是否需要 Pro，返回[Plus / Pro 判断](codex-plus-or-pro.md)。已确认使用强度，可以查看 [嘉哥GPT的 Pro 方案说明](https://www.gpt4.pro/pro/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide&utm_content=gpt_pro_5x_20x)。
+仍不确定是否需要 Pro，返回[Plus / Pro 判断](codex-plus-or-pro.md)。已确认使用强度，可以查看 [嘉哥GPT的 Pro 方案说明](https://www.gpt4.pro/pro/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=gpt_pro_5x_20x_end)。
 
-官方来源：[Codex Pricing](https://learn.chatgpt.com/docs/pricing)。最后核验：2026-07-15。
-
+官方来源：[Using Codex with your ChatGPT plan](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) · [Using Credits for Flexible Usage](https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-free-go-plus-pro-sora)。最后核验：2026-08-04。

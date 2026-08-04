@@ -60,7 +60,6 @@ OpenAI 官方说明指出，Codex 登录凭证可能缓存在本地文件或系�
 
 ## 下一步
 
-付款现场异常请看[支付失败分流](payment-failed.md)。准备长期使用，可以查看 [嘉哥GPT的账号与稳定性说明](https://www.gpt4.pro/safe/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide&utm_content=account_safety)。
+付款现场异常请看[支付失败分流](payment-failed.md)。准备长期使用，可以查看 [嘉哥GPT的账号与稳定性说明](https://www.gpt4.pro/safe/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=account_safety_end)。
 
-官方来源：[Codex Authentication](https://learn.chatgpt.com/docs/auth)。最后核验：2026-07-15。
-
+官方参考：[OpenAI Account Sharing Policy](https://help.openai.com/en/articles/10471989) · [OpenAI Codex documentation](https://developers.openai.com/codex)。最后核验：2026-08-04。

@@ -42,7 +42,6 @@
 
 ## 下一步
 
-继续比较渠道前，先看[账号与渠道安全清单](account-safety.md)。如果你希望按稳定性而不是最低价筛选，可以查看 [嘉哥GPT的稳定开通检查页](https://www.gpt4.pro/stable/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide&utm_content=no_overseas_card)。
+继续比较渠道前，先看[账号与渠道安全清单](account-safety.md)。如果你希望按稳定性而不是最低价筛选，可以查看 [嘉哥GPT的稳定开通检查页](https://www.gpt4.pro/stable/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=no_overseas_card_end)。
 
 > 嘉哥GPT是第三方服务说明站，并非 OpenAI 官方或官方授权渠道。官方套餐和权益以账号内显示为准。
-

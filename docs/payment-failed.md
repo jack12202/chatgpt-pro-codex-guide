@@ -47,9 +47,8 @@
 
 ## 下一步
 
-如果你已完成分类但仍无法恢复，可以进入 [嘉哥GPT的 Pro / Codex 支付排查页](https://www.gpt4.pro/pay/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide&utm_content=payment_failed)。
+如果你已完成分类但仍无法恢复，可以进入 [嘉哥GPT的 Pro / Codex 支付排查页](https://www.gpt4.pro/pay/?utm_source=github&utm_medium=repository&utm_campaign=codex_guide_202608&utm_content=payment_failed_end)。
 
 额度问题请看[Codex 额度排查](codex-usage-limits.md)，渠道风险请看[账号与渠道安全清单](account-safety.md)。
 
 > 本文不替代银行、OpenAI 或支付通道的最终处理结果，也不承诺退款一定成功。
-
